@@ -44,8 +44,8 @@ OOP · SOLID · MVC · Feature-Sliced Design (FSD) · Dependency Injection
 
 ## 📫 Contact
 
-- Telegram: [@notbrighton](https://t.me/notbrighton)
-- Email: [deadbyte0x@proton.me](mailto:deadbyte0x@proton.me)
+- Telegram: [click](https://t.me/notbrighton)
+- Email: [email](mailto:deadbyte0x@proton.me)
 
 ## 🎯 Career Goals
 
